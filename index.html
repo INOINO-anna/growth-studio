@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="vi" data-view="auth">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI TikTok Growth Studio</title>
+<meta name="description" content="AI TikTok Growth Studio — ứng dụng AI hỗ trợ phát triển tài khoản TikTok đa lĩnh vực: khám phá nội dung, phân tích xu hướng, sáng tạo video và theo dõi tăng trưởng follower.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2322d3ee'/%3E%3Cstop offset='.6' stop-color='%238b5cf6'/%3E%3Cstop offset='1' stop-color='%23f472b6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='9' fill='url(%23g)'/%3E%3Cpath d='M8 21l6-6 4 4 7-8' fill='none' stroke='white' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap"></noscript>
+<link rel="stylesheet" href="assets/css/style.css">
+<script>
+  /* Chọn màn hình trước khi vẽ trang để không bị nháy */
+  (function () {
+    var s = null;
+    try { s = sessionStorage.getItem('ags_session') || localStorage.getItem('ags_session'); } catch (e) {}
+    document.documentElement.setAttribute('data-view', s ? 'app' : 'auth');
+  })();
+</script>
+</head>
+<body>
+
+<!-- =========================== ĐĂNG NHẬP =========================== -->
+<div id="auth" class="auth">
+  <section class="auth-hero">
+    <a class="brand" href="#">
+      <span class="brand-mark"><i data-i="trending-up"></i></span>
+      <span class="brand-name">AI TikTok Growth Studio</span>
+    </a>
+
+    <div class="hero-copy">
+      <span class="pill"><span class="dot-live"></span>Cố vấn tăng trưởng AI cho creator</span>
+      <h1>Phát triển kênh TikTok <span class="grad-text">nhanh hơn với AI</span></h1>
+      <p>Khám phá nội dung, phân tích xu hướng, sáng tạo video và theo dõi tăng trưởng follower cho mọi lĩnh vực trong cùng một bảng điều khiển.</p>
+      <ul class="features">
+        <li><span class="fi c-cyan"><i data-i="compass"></i></span><div><b>Khám phá nội dung</b><small>Ý tưởng video theo từng lĩnh vực</small></div></li>
+        <li><span class="fi c-purple"><i data-i="trending-up"></i></span><div><b>Phân tích xu hướng</b><small>Hashtag, âm thanh, khung giờ vàng</small></div></li>
+        <li><span class="fi c-pink"><i data-i="clapperboard"></i></span><div><b>Sáng tạo video AI</b><small>Kịch bản, hook và caption</small></div></li>
+        <li><span class="fi c-teal"><i data-i="users"></i></span><div><b>Theo dõi follower</b><small>Mục tiêu và biểu đồ tăng trưởng</small></div></li>
+      </ul>
+    </div>
+
+    <div class="hero-preview" aria-hidden="true">
+      <div class="hp-float"><i data-i="sparkles"></i>AI: đăng lúc 19:30 để tối ưu tương tác</div>
+      <div class="card">
+        <div class="hp-top"><span class="stat-label">Tổng người theo dõi</span><span class="stat-icon c-cyan"><i data-i="users"></i></span></div>
+        <div class="hp-value">14.8M <span class="delta"><i data-i="trending-up"></i>+12.4%</span></div>
+        <svg class="hp-spark" viewBox="0 0 400 64" preserveAspectRatio="none">
+          <defs><linearGradient id="hpg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity=".35"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></linearGradient></defs>
+          <path d="M0 54 C40 52 70 50 110 45 S180 36 220 30 S300 18 340 12 S385 7 400 6 L400 64 L0 64Z" fill="url(#hpg)"/>
+          <path d="M0 54 C40 52 70 50 110 45 S180 36 220 30 S300 18 340 12 S385 7 400 6" fill="none" stroke="#22d3ee" stroke-width="2" vector-effect="non-scaling-stroke"/>
+        </svg>
+        <div class="hp-foot"><span>Mục tiêu 15.0M</span><b>98.6% hoàn thành</b></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="auth-panel">
+    <div class="auth-card">
+      <a class="brand auth-brand-mobile" href="#">
+        <span class="brand-mark"><i data-i="trending-up"></i></span>
+        <span class="brand-name">AI TikTok Growth Studio</span>
+      </a>
+      <h2 id="authTitle">Chào mừng trở lại</h2>
+      <p class="lead" id="authLead">Đăng nhập để tiếp tục phát triển kênh TikTok của bạn.</p>
+
+      <div class="qr-pending-note" id="qrPendingNote" hidden><i data-i="smartphone"></i><span>Đăng nhập trên điện thoại này để xác nhận cho máy tính đang chờ quét mã QR.</span></div>
+
+      <!-- Chọn cách đăng nhập -->
+      <div class="auth-tabs" id="authTabs" role="tablist" aria-label="Cách đăng nhập">
+        <button type="button" role="tab" id="tabPassword" data-tab="password" aria-selected="true" aria-controls="loginForm"><i data-i="lock" class="ic-sm"></i>Mật khẩu</button>
+        <button type="button" role="tab" id="tabQr" data-tab="qr" aria-selected="false" aria-controls="qrPane" tabindex="-1"><i data-i="qr-code" class="ic-sm"></i>Quét mã QR</button>
+      </div>
+
+      <!-- Form đăng nhập -->
+      <form id="loginForm" class="auth-form" role="tabpanel" aria-labelledby="tabPassword" novalidate>
+        <div class="form-alert" role="alert" hidden><i data-i="alert"></i><span></span></div>
+        <div class="fl">
+          <label for="loginId">Email hoặc số điện thoại</label>
+          <div class="input-wrap">
+            <i data-i="user"></i>
+            <input class="input" id="loginId" name="username" type="text" data-id-input autocomplete="username" autocapitalize="off" spellcheck="false" placeholder="ten@email.com hoặc 0912 345 678" required>
+          </div>
+        </div>
+        <div class="fl">
+          <div class="row-between">
+            <label for="loginPassword">Mật khẩu</label>
+            <a href="#" class="link-btn" id="forgotLink">Quên mật khẩu?</a>
+          </div>
+          <div class="input-wrap">
+            <i data-i="lock"></i>
+            <input class="input has-toggle" id="loginPassword" name="password" type="password" autocomplete="current-password" placeholder="Nhập mật khẩu" required minlength="6">
+            <button type="button" class="pw-toggle" aria-label="Hiện mật khẩu" aria-pressed="false"><i data-i="eye"></i></button>
+          </div>
+        </div>
+        <label class="check-line"><input type="checkbox" class="cbx" id="remember" checked> Ghi nhớ đăng nhập trên thiết bị này</label>
+        <button type="submit" class="btn btn-primary btn-lg btn-block" id="loginSubmit">Đăng nhập <i data-i="arrow-right" class="ic-sm"></i></button>
+        <div class="divider">hoặc</div>
+        <button type="button" class="btn btn-lg btn-block" id="demoBtn"><i data-i="sparkles" class="ic-sm"></i>Dùng tài khoản demo</button>
+        <div class="demo-note"><i data-i="info"></i><div>Tài khoản demo: <b>demo@growthstudio.vn</b> · mật khẩu <b>123456</b></div></div>
+        <p class="switch-line">Chưa có tài khoản? <a href="#" class="link-btn" data-auth-switch="register">Đăng ký ngay</a></p>
+      </form>
+
+      <!-- Đăng nhập bằng mã QR -->
+      <div id="qrPane" class="qr-pane" role="tabpanel" aria-labelledby="tabQr" data-state="idle" hidden>
+        <div class="qr-box" aria-live="polite">
+          <div class="qr-img"></div>
+          <div class="qr-cover qr-cover-loading"><span class="spinner"></span></div>
+          <div class="qr-cover qr-cover-scanned"><span class="qr-ok"><i data-i="check"></i></span><b>Đã quét</b><small>Chờ xác nhận trên điện thoại</small></div>
+          <div class="qr-cover qr-cover-done"><span class="qr-ok"><i data-i="check"></i></span><b>Đã xác nhận</b></div>
+          <div class="qr-cover qr-cover-retry"><button type="button" class="btn btn-sm" data-qr-renew><i data-i="refresh" class="ic-sm"></i>Tạo mã mới</button></div>
+          <div class="qr-cover qr-cover-off"><i data-i="qr-code"></i></div>
+        </div>
+        <p class="qr-status" id="qrStatus" role="status"></p>
+        <p class="qr-time" id="qrTime"></p>
+        <div class="qr-note" id="qrNote" hidden></div>
+        <ol class="qr-steps">
+          <li><span>Mở <b>AI TikTok Growth Studio</b> trên điện thoại và đăng nhập.</span></li>
+          <li><span>Quét mã bằng camera điện thoại, mở đường link hiện ra.</span></li>
+          <li><span>Kiểm tra thông tin rồi bấm <b>Xác nhận đăng nhập</b>.</span></li>
+        </ol>
+        <label class="check-line"><input type="checkbox" class="cbx" id="qrRemember" checked> Ghi nhớ đăng nhập trên máy này</label>
+        <p class="switch-line">Chưa có tài khoản? <a href="#" class="link-btn" data-auth-switch="register">Đăng ký ngay</a></p>
+      </div>
+
+      <!-- Form đăng ký -->
+      <form id="registerForm" class="auth-form" novalidate hidden>
+        <div class="form-alert" role="alert" hidden><i data-i="alert"></i><span></span></div>
+        <div class="fl">
+          <label for="regName">Họ và tên</label>
+          <div class="input-wrap"><i data-i="user"></i><input class="input" id="regName" type="text" autocomplete="name" placeholder="Nguyễn Văn A"></div>
+        </div>
+        <div class="fl">
+          <label for="regId">Email hoặc số điện thoại</label>
+          <div class="input-wrap"><i data-i="user"></i><input class="input" id="regId" type="text" data-id-input autocomplete="username" autocapitalize="off" spellcheck="false" placeholder="ten@email.com hoặc 0912 345 678"></div>
+        </div>
+        <div class="two">
+          <div class="fl">
+            <label for="regPassword">Mật khẩu</label>
+            <div class="input-wrap"><i data-i="lock"></i><input class="input" id="regPassword" type="password" autocomplete="new-password" placeholder="Tối thiểu 6 ký tự"></div>
+          </div>
+          <div class="fl">
+            <label for="regPassword2">Nhập lại</label>
+            <div class="input-wrap"><i data-i="lock"></i><input class="input" id="regPassword2" type="password" autocomplete="new-password" placeholder="Xác nhận"></div>
+          </div>
+        </div>
+        <label class="check-line"><input type="checkbox" class="cbx" id="regAgree"> Tôi đồng ý với điều khoản sử dụng và chính sách bảo mật</label>
+        <button type="submit" class="btn btn-primary btn-lg btn-block" id="regSubmit"><i data-i="user-plus" class="ic-sm"></i>Tạo tài khoản</button>
+        <p class="switch-line">Đã có tài khoản? <a href="#" class="link-btn" data-auth-switch="login">Đăng nhập</a></p>
+      </form>
+    </div>
+    <p class="auth-foot">© 2026 AI TikTok Growth Studio · Công cụ độc lập, không liên kết với TikTok.</p>
+  </section>
+</div>
+
+<!-- =========================== ỨNG DỤNG =========================== -->
+<div id="app">
+  <header class="topbar">
+    <button class="icon-btn hamburger" id="sbMobileBtn" aria-label="Mở menu" aria-controls="sidebar" aria-expanded="false"><i data-i="menu"></i></button>
+    <a href="#/tong-quan" class="top-brand">AI TikTok Growth Studio</a>
+
+    <div class="dropdown" id="acctDrop">
+      <button class="acct-btn" data-toggle aria-haspopup="true" aria-expanded="false">
+        <span class="avatar" id="acctAvatar">CP</span>
+        <span class="acct-handle" id="acctHandle">@creator_pro_vn</span>
+        <i data-i="chevron-down" class="ic-sm"></i>
+      </button>
+      <div class="menu" id="acctMenu" hidden></div>
+    </div>
+
+    <nav class="topnav" aria-label="Điều hướng nhanh">
+      <a href="#/thong-ke" data-route="thong-ke">Analytics</a>
+      <a href="#/sang-tao" data-route="sang-tao">Content Hub</a>
+      <a href="#/smart-engagement" data-route="smart-engagement">Automation</a>
+    </nav>
+
+    <div class="top-actions">
+      <div class="dropdown" id="notiDrop">
+        <button class="icon-btn" data-toggle aria-haspopup="true" aria-expanded="false" aria-label="Thông báo">
+          <i data-i="bell"></i><span class="badge-dot" id="notiDot"></span>
+        </button>
+        <div class="menu menu-right menu-wide" hidden>
+          <div class="menu-head"><b>Thông báo</b><button class="link-btn" id="markRead">Đánh dấu đã đọc</button></div>
+          <div class="noti"><span class="act-icon c-pink"><i data-i="flame"></i></span><div><b>Video #41 vượt 500K lượt xem</b><small>1 giờ trước</small></div></div>
+          <div class="noti"><span class="act-icon c-cyan"><i data-i="hash"></i></span><div><b>#AITech tăng 182% trong 24 giờ</b><small>3 giờ trước</small></div></div>
+          <div class="noti"><span class="act-icon c-purple"><i data-i="target"></i></span><div><b>Đã đạt 98.6% mục tiêu 15M follower</b><small>Hôm nay</small></div></div>
+        </div>
+      </div>
+      <a class="icon-btn" href="#/cai-dat" aria-label="Cài đặt"><i data-i="settings"></i></a>
+      <button class="btn btn-primary" id="newCampaign"><i data-i="plus" class="ic-sm"></i><span class="new-campaign-label">Tạo chiến dịch</span></button>
+    </div>
+  </header>
+
+  <div class="shell">
+    <aside class="sidebar" id="sidebar" aria-label="Menu chính">
+      <div class="sb-head">
+        <span class="avatar avatar-lg" id="sbAvatar">CP</span>
+        <div class="sb-name"><b>Growth Studio</b><small id="sbUser">Creator Pro</small></div>
+        <button class="icon-btn sb-collapse" id="sbCollapse" aria-label="Thu gọn menu"><i data-i="chevron-left"></i></button>
+      </div>
+      <nav class="sb-nav" id="sbNav"></nav>
+      <div class="sb-foot">
+        <a href="#/cai-dat" class="sb-foot-link" title="Cài đặt"><i data-i="settings"></i><span class="label">Cài đặt</span></a>
+        <button type="button" class="sb-foot-link" data-action="logout" title="Đăng xuất"><i data-i="log-out"></i><span class="label">Đăng xuất</span></button>
+      </div>
+    </aside>
+    <div class="sb-overlay" id="sbOverlay"></div>
+
+    <main class="main" id="main">
+      <!-- ---------- TỔNG QUAN ---------- -->
+      <section class="view flow" id="overview" aria-label="Tổng quan">
+        <h1 class="sr-only">Tổng quan</h1>
+        <div class="grid stats">
+          <article class="card stat">
+            <div class="stat-top"><span class="stat-label">Tổng người theo dõi</span><span class="stat-icon c-cyan"><i data-i="users"></i></span></div>
+            <div class="stat-bottom"><span class="stat-value">14.8M</span><span class="delta"><i data-i="trending-up"></i>+12.4%</span></div>
+          </article>
+          <article class="card stat">
+            <div class="stat-top"><span class="stat-label">Tăng trưởng người theo dõi</span><span class="stat-icon c-purple"><i data-i="rocket"></i></span></div>
+            <div class="stat-bottom"><span class="stat-value">+240.5%</span><span class="delta"><i data-i="trending-up"></i>+45.2%</span></div>
+          </article>
+          <article class="card stat">
+            <div class="stat-top"><span class="stat-label">Tổng lượt xem</span><span class="stat-icon c-pink"><i data-i="eye"></i></span></div>
+            <div class="stat-bottom"><span class="stat-value">89.2M</span><span class="delta"><i data-i="trending-up"></i>+88.1%</span></div>
+          </article>
+          <article class="card stat">
+            <div class="stat-top"><span class="stat-label">Tỷ lệ tương tác</span><span class="stat-icon c-teal"><i data-i="heart"></i></span></div>
+            <div class="stat-bottom"><span class="stat-value">14.2%</span><span class="delta"><i data-i="trending-up"></i>+3.1%</span></div>
+          </article>
+        </div>
+
+        <div class="grid row-2">
+          <article class="card">
+            <div class="card-head">
+              <div><h2 class="card-title">Lĩnh vực &amp; Chiến lược</h2><p class="card-sub">Chủ đề &amp; từ khóa tối ưu hóa kênh</p></div>
+              <button class="icon-btn icon-btn-sm" id="editStrategy" aria-label="Chỉnh sửa lĩnh vực và chiến lược"><i data-i="pencil"></i></button>
+            </div>
+            <div class="chips" id="strategyChips"></div>
+            <div class="kw-row"><span>Từ khóa chính: <b id="kwText"></b></span><span>Độ cạnh tranh: <b id="compText"></b></span></div>
+          </article>
+
+          <article class="card advisor">
+            <div class="card-head">
+              <div class="advisor-title"><span class="advisor-icon"><i data-i="bot"></i></span><h2 class="card-title">Cố vấn Tăng trưởng AI</h2></div>
+              <span class="live"><span class="dot-live"></span>Trực tuyến</span>
+            </div>
+            <p class="advice" id="adviceText" aria-live="polite"></p>
+            <div class="btn-row">
+              <a class="btn btn-light" href="#/kham-pha">Khám phá video</a>
+              <a class="btn" href="#/sang-tao/video">Tạo video AI</a>
+              <button class="btn" id="optimizeBtn">Tối ưu chiến lược</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="grid row-3">
+          <article class="card goal">
+            <div class="card-head"><h2 class="card-title">Mục tiêu tăng trưởng</h2><span class="pill-badge" id="goalPct">98.6%</span></div>
+            <div class="goal-mid">
+              <div class="goal-line"><b id="goalText">14.8M / 15.0M followers</b><span class="goal-left" id="goalLeft">Còn 2 ngày</span></div>
+              <div class="progress" role="progressbar" aria-label="Tiến độ mục tiêu follower" aria-valuemin="0" aria-valuemax="100" aria-valuenow="98.6"><span id="goalBar" data-w="98.6"></span></div>
+            </div>
+            <p class="card-note" id="goalNote">Cột mốc 15M người theo dõi trong tháng này.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-head"><h2 class="card-title">Kế hoạch hôm nay</h2><span class="count-link" id="todoCount"></span></div>
+            <div class="todo" id="todoList"></div>
+          </article>
+
+          <article class="card">
+            <div class="card-head"><h2 class="card-title">Hoạt động gần đây</h2><button class="link-btn" id="actMore" aria-expanded="false">Xem tất cả →</button></div>
+            <ul class="activity" id="activityList"></ul>
+          </article>
+        </div>
+
+        <div class="grid row-4 stretch">
+          <article class="card">
+            <div class="card-head">
+              <div><h2 class="card-title">Biểu đồ tăng trưởng người theo dõi</h2><p class="card-sub">Xu hướng 7 ngày gần nhất · rê chuột để xem chi tiết</p></div>
+              <span class="legend"><i></i>Followers</span>
+            </div>
+            <div class="chart" id="growthChart"></div>
+          </article>
+
+          <article class="card">
+            <div class="card-head"><div><h2 class="card-title">Hiệu suất nội dung</h2><p class="card-sub">Phân bổ loại video tương tác cao</p></div></div>
+            <div class="perf">
+              <div class="perf-row"><div class="perf-head"><span>Video ngắn (Shorts)</span><b>65%</b></div><div class="bar"><span class="g1" data-w="65"></span></div></div>
+              <div class="perf-row"><div class="perf-head"><span>Livestream bán hàng</span><b>20%</b></div><div class="bar"><span class="g2" data-w="20"></span></div></div>
+              <div class="perf-row"><div class="perf-head"><span>Video hướng dẫn</span><b>15%</b></div><div class="bar"><span class="g3" data-w="15"></span></div></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ---------- CÁC TRANG KHÁC (vẽ bằng JS) ---------- -->
+      <section class="view" id="dynView" hidden></section>
+    </main>
+  </div>
+</div>
+
+<div class="toasts" id="toasts" aria-live="polite"></div>
+
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/config.js"></script>
+<script src="assets/vendor/qrcode.js"></script>
+<script src="assets/js/cloud.js"></script>
+<script src="assets/js/auth.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/ai.js"></script>
+<script src="assets/js/pages.js"></script>
+<script src="assets/js/video.js"></script>
+<script>
+  UI.hydrate();
+  AuthView.init();
+  if (Auth.current()) App.start();
+</script>
+</body>
+</html>
